@@ -350,6 +350,7 @@ Libraries and tools that don't fall under the larger class of applications above
 ### JavaScript
 
 - [NodeJS extension to SocketCAN](https://github.com/sebi2k1/node-can) - Allows you to communicate over CAN networks with simple JavaScript functions.
+- [NHTSA Vehicle Safety Ratings MCP](https://github.com/theluckystrike/nhtsa-vehicle-safety-ratings-mcp) - Open-source TypeScript Model Context Protocol server for querying public NHTSA vehicle recalls, owner complaints, and crash safety ratings by model year, make, and model.
 
 # Companies and Jobs
 
