@@ -143,6 +143,7 @@ These lists are related to a specific protocol that you will find in the world o
 ## Courses
 
 - [Udacity's Self Driving Car Engineer Course](https://github.com/udacity/self-driving-car) - The content for Udacity's self driving car software engineer course. The actual course on Udacity's website is [here](https://www.udacity.com/course/self-driving-car-engineer-nanodegree--nd013).
+- [Ocsaly Academy - Car Hacking and CAN Bus courses](https://ocsaly.com/) - Video courses on CAN bus sniffing, UDS diagnostics, ECU communication and key fob radio, plus a free [OBD-II fault code library](https://ocsaly.com/fault-codes/).
 
 ## Blogs
 
