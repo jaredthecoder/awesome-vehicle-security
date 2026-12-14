@@ -299,6 +299,7 @@ Software applications that will help you hack your car, investigate it's signals
 - [talking-with-cars](https://github.com/P1kachu/talking-with-cars) - CAN related scripts, and scripts to use a car as a gamepad
 - [CANalyzat0r](https://github.com/schutzwerk/CANalyzat0r) - A security analysis toolkit for proprietary car protocols.
 - [Tesla Mod](https://github.com/hypery11/flipper-tesla-fsd) - Tesla CAN bus toolkit for Flipper Zero and ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, and 30+ more CAN handlers. Open source (GPL-3.0).
+- [Caruspex](https://github.com/SenseiIssei/Caruspex) - Open source (MIT) car diagnostics app in Rust for Windows, Linux and macOS. Reads and clears fault codes and shows live data from every control unit over OBD-II, UDS and K-Line (KWP1281, KWP2000, VW TP 2.0) using ELM327, J2534, SLCAN, SocketCAN, KKL, BMW ENET or DoIP. No coding or flashing; adapter sessions can be recorded and replayed.
 
 ## Libraries and Tools
 
